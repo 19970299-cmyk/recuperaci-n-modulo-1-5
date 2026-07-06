@@ -1,0 +1,25 @@
+/* Estilos generales y paleta de colores coherente */
+body {
+    background-color: #f8f6f0; /* Fondo crema cálido para cafetería */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #3e2723; /* Texto marrón oscuro */
+}
+
+/* Títulos personalizados */
+h1, h2, h3 {
+    color: #4e342e; /* Tono café más intenso */
+}
+
+/* Modificaciones de espaciado y márgenes visuales */
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+/* Efecto hover interactivo mediante clases de CSS */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: #211510 !important;
+}
