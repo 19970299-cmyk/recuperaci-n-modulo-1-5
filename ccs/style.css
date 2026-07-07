@@ -23,3 +23,58 @@ h1, h2, h3 {
 footer {
     background-color: #211510 !important;
 }
+
+/* Paleta de colores coherente para la cafetería */
+:root {
+    --cafe-oscuro: #4a2c11;   /* Color principal para títulos */
+    --cafe-crema: #f4ede4;    /* Fondo suave para secciones */
+    --cafe-acento: #c08246;   /* Color para detalles o botones */
+    --texto-oscuro: #2b2b2b;  /* Texto principal legible */
+}
+
+/* Estilo general del cuerpo */
+body {
+    background-color: #ffffff;
+    color: var(--texto-oscuro);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Personalización de la sección de Bienvenida (Hero Section) */
+.bg-light {
+    background-color: var(--cafe-crema) !important; /* Cambia el fondo gris de Bootstrap por un tono crema */
+}
+
+/* Título principal de la cafetería */
+h1 {
+    color: var(--cafe-oscuro);
+}
+
+/* Título de las secciones */
+h2 {
+    color: var(--cafe-oscuro);
+    font-weight: 700;
+    position: relative;
+}
+
+/* Personalización de las Tarjetas del Menú (Cards) */
+.card {
+    border: 1px solid #e0dcd5;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Le da una sombra suave muy elegante */
+    transition: transform 0.3s ease;
+}
+
+/* Efecto visual cuando pasas el mouse sobre un producto */
+.card:hover {
+    transform: translateY(-5px); /* La tarjeta sube un poquito, se ve muy pro */
+}
+
+.card-title {
+    color: var(--cafe-oscuro);
+    font-weight: 600;
+}
+
+/* Margen extra para separar las secciones de forma clara */
+section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
